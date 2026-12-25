@@ -9,4 +9,6 @@ Target = base
 Description = Fixing up some stuff...
 When = PostTransaction
 Depends = calamares
-Exec = /usr/bin/mkdir /home/live/Desktop && /usr/bin/cp /root/calamares.desktop /home/live/Desktop/calamares.desktop && /usr/bin/chown -R live:live /home/live/Desktop/calamares.desktop && /usr/bin/chmod +x /home/live/Desktop/calamares.desktop
+Exec = /usr/bin/mkdir /home/live/Desktop
+Exec =/usr/bin/chown -R live:live /home/live/Desktop/calamares.desktop
+Exec = /usr/bin/chmod +x /home/live/Desktop/calamares.desktop

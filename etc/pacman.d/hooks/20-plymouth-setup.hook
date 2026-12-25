@@ -1,4 +1,3 @@
-# remove from airootfs!
 [Trigger]
 Operation = Install
 Operation = Upgrade
@@ -9,4 +8,4 @@ Target = base
 Description = Updating Plymouth themes and adding infinity theme...
 When = PostTransaction
 Depends = plymouth
-Exec = /usr/bin/plymouth-set-default-theme -R infinity
+Exec = /usr/bin/plymouth-set-default-theme infinity-bgrt

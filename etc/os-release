@@ -1,10 +1,10 @@
-NAME="Infinity Linux 2026.11.3"
+NAME="Infinity Linux 2027.1.1"
 PRETTY_NAME="Infinity Linux"
 ID=arch
 BUILD_ID=rolling
 ANSI_COLOR="38;2;23;147;209"
-HOME_URL="https://evansogala.github.io/infinity-linux-web"
+HOME_URL="https://infinity-linux-arch.github.io"
 SUPPORT_URL="https://github.com/EvansOgala"
 BUG_REPORT_URL="https://github.com/EvansOgala"
 IMAGE_ID=eminence
-IMAGE_VERSION=2026.11.3
+IMAGE_VERSION=2026.1.1

@@ -6,7 +6,7 @@ if [ ! -f "$MARKER" ]; then
     mkdir -p "$(dirname "$MARKER")"
 
     xdg-user-dirs-update --force
-    plasma-apply-wallpaperimage /usr/share/wallpapers/default.jpg
+    plasma-apply-wallpaperimage /usr/share/wallpapers/infworld.png
 
      if [ "$USER" != "live" ]; then
         rm -v ~/Desktop/calamares2.desktop /usr/share/applications/calamares2.desktop &
