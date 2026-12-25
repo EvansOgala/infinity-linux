@@ -28,6 +28,8 @@
 - profiledef.sh   (ArchISO profile configuration)
 - steps.sh        (Automated build script)
 
+<h2>WARNING: XZ compression is used here for the airootfs, so if ur processor can't handle xz, please switch to zstd.</h2>
+
 ## Requirements
 
 ### Build host:
